@@ -1,6 +1,6 @@
 # KNIME® Vue Headless Virtual Scroller
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=KNIME_vue-headless-virtual-scrolling&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=KNIME_vue-headless-virtual-scrolling)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=knime_vue-headless-virtual-scrolling&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=knime_vue-headless-virtual-scrolling)
 
 This repository is maintained by the [KNIME UI Extensions Development Team](mailto:team-ui-extensions@knime.com).
 
